@@ -1,0 +1,67 @@
+cff-version: 1.2.0
+message: "If you use this dataset or analysis code, please cite the paper below."
+title: "Shed Some Fear - Data and Analysis Code"
+abstract: >-
+  Data and R analysis scripts for the CHI '24 paper "Effects of a Gaze-Based
+  2D Platform Game on User Enjoyment, Perceived Competence, and Digital Eye
+  Strain". Contains per-session questionnaire responses, demographics, and
+  raw behavioural log files from a five-day longitudinal between-subjects
+  study (N=17) comparing eye-gaze and mouse interaction.
+type: dataset
+license: CC-BY-4.0
+authors:
+  - family-names: Colley
+    given-names: Mark
+    orcid: "https://orcid.org/0000-0001-5207-5029"
+    email: mark.colley@uni-ulm.de
+  - family-names: Wanner
+    given-names: Beate
+  - family-names: "Rädler"
+    given-names: Max
+  - family-names: "Rötzer"
+    given-names: Marcel
+  - family-names: Frommel
+    given-names: Julian
+  - family-names: Hirzle
+    given-names: Teresa
+  - family-names: Jansen
+    given-names: Pascal
+  - family-names: Rukzio
+    given-names: Enrico
+preferred-citation:
+  type: conference-paper
+  title: >-
+    Effects of a Gaze-Based 2D Platform Game on User Enjoyment, Perceived
+    Competence, and Digital Eye Strain
+  year: 2024
+  collection-title: >-
+    Proceedings of the CHI Conference on Human Factors in Computing Systems
+    (CHI '24)
+  doi: "10.1145/3613904.3641909"
+  isbn: "979-8-4007-0330-0"
+  publisher:
+    name: "Association for Computing Machinery"
+  conference:
+    name: "CHI '24"
+    city: Honolulu
+    region: HI
+    country: US
+    date-start: "2024-05-11"
+    date-end: "2024-05-16"
+  authors:
+    - family-names: Colley
+      given-names: Mark
+    - family-names: Wanner
+      given-names: Beate
+    - family-names: "Rädler"
+      given-names: Max
+    - family-names: "Rötzer"
+      given-names: Marcel
+    - family-names: Frommel
+      given-names: Julian
+    - family-names: Hirzle
+      given-names: Teresa
+    - family-names: Jansen
+      given-names: Pascal
+    - family-names: Rukzio
+      given-names: Enrico
